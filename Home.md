@@ -18,6 +18,6 @@ Welcome to the autovax-docs wiki!
 
 # HELP REQUIRED TO:
 * recruit volunteers
-* read papers and come up with an algorithm to create a vaccine
+* read papers and come up with an algorithm to create a vaccine (@immunologists @molecular_biologists who do protein modelling)
 * design web page mock-up
 * ... (TBA) 
