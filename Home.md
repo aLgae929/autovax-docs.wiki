@@ -16,7 +16,7 @@ Welcome to the autovax-docs wiki!
 ## Offer to help out on tasks via Trello
 * Trello self-invite link:  https://trello.com/invite/b/CNkcGjJN/f60f1fb1471959b2ab13e19e58a1426d/autovax
 ## Collaborate on GitHub
-* GitHub link:  https://github.com/autovax-wuhan2020
+* GitHub link:  https://github.com/Autovax/AutovaxWeb
 
 # HELP REQUIRED TO:
 * recruit volunteers
